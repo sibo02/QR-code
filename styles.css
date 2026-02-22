@@ -1,0 +1,48 @@
+* { 
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+
+}
+:root {
+      --slate-300: hsl(212, 45%, 89%);
+      --slate-500: hsl(216, 15%, 48%);
+      --slate-900: hsl(218, 44%, 22%);
+}
+html {
+ background-color: var(--slate-300);
+ font-size: 15px;
+ font-weight: 400;
+ font-family: 'outfit',sans-serif;
+}
+.card {
+    max-width: 300px;
+    margin:100px auto;
+    background-color: #fff;
+    padding: 15px 15px 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 3px 3px 20px 0 var(--slate-500);
+}
+.card.content {
+   color: var(--slate-500);
+   margin: 0 auto;
+   max-width: 90%;
+     
+
+
+}
+.card .image.img {
+    border-radius: 15px;
+    
+}
+.card .content h2 {
+    color: var(--slate-900);
+    font-size: 20px;
+    margin-bottom: 15px 0;
+    font-weight: 700;
+}
+
+img{ 
+    width: 100%;
+}
